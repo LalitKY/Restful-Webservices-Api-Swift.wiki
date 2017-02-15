@@ -1,4 +1,3 @@
-Welcome to the Restful-Webservices-Api-Swift wiki!
 
 # Restful Api call in Swift.
 
